@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Lexical Analysis-Based Interpreter/1.0.0": {
+        "runtime": {
+          "Lexical Analysis-Based Interpreter.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lexical Analysis-Based Interpreter/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

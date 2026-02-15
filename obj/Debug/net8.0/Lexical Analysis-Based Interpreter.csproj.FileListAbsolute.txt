@@ -1,0 +1,28 @@
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.exe
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.deps.json
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.runtimeconfig.json
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.dll
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.pdb
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.AssemblyInfoInputs.cache
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.AssemblyInfo.cs
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.csproj.CoreCompileInputs.cache
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.dll
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\obj\Debug\net8.0\refint\Lexical Analysis-Based Interpreter.dll
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.pdb
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.genruntimeconfig.cache
+C:\Users\ekina\source\repos\Lexical Analysis-Based Interpreter\obj\Debug\net8.0\ref\Lexical Analysis-Based Interpreter.dll
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.exe
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.deps.json
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.runtimeconfig.json
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.dll
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\bin\Debug\net8.0\Lexical Analysis-Based Interpreter.pdb
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.AssemblyInfoInputs.cache
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.AssemblyInfo.cs
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.csproj.CoreCompileInputs.cache
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.dll
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\obj\Debug\net8.0\refint\Lexical Analysis-Based Interpreter.dll
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.pdb
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\obj\Debug\net8.0\Lexical Analysis-Based Interpreter.genruntimeconfig.cache
+C:\Users\ekina\Documents\GitHub\Lexical-Analysis-Based-Interpreter\obj\Debug\net8.0\ref\Lexical Analysis-Based Interpreter.dll

@@ -1,0 +1,13 @@
+int sum.
+move 0 to sum.
+
+int n.
+move 12 to n.
+
+loop n times [ {Merhaba ben bir yorumum!}
+  out “Adding ”, n, “ to sum...”, newline.
+  add n to sum.
+  sub 1 from n.
+]
+
+out newline, “Sum = ”, sum.
